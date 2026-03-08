@@ -6,23 +6,23 @@ PokéLearn is a gamified, Pokémon-inspired web application that teaches data sc
 
 ---
 
-## ✨ Features
+## Features
 
-### 🧠 Adaptive Learning
+### Adaptive Learning
 - **Skill Assessment Pretest** — A 12-question diagnostic determines your starting rank (Beginner, Intermediate, or Advanced) and assigns your starter Pokémon.
 - **Dynamic Adaptive Quizzes** — Each module section features an AI-generated question bank (~100 questions per module) with three difficulty tiers. The quiz engine tracks your streak and promotes/demotes you between Easy → Medium → Hard in real time.
 - **Personalized Module Path** — Recommended learning modules adapt based on your pretest results.
 
-### 🎮 Pokémon-Inspired Game Loop
+### Pokémon-Inspired Game Loop
 - **Overworld Map** — Navigate a node-based world map with animated sprites representing each curriculum zone.
 - **Random Encounters & Battles** — Answer data science questions to deal damage to wild Pokémon. Correct answers boost your catch rate.
 - **Catch Mechanic** — Physics-based Poké Ball throw animation with shake, burst, and capture sequences.
 - **KnowledgeDex** — Track all concepts you've caught, organized by zone.
 
-### 🤖 AI-Powered Tutor
+### AI-Powered Tutor
 - **LLaMA Video Assistant** — An integrated AI chatbot (powered by Groq's LLaMA 3.1 API) provides contextual help based on the current video lesson's transcript. Responses render with full markdown formatting (bold, bullets, code).
 
-### 🎨 Visual Polish
+### Visual Polish
 - **Animated Sprites** — All Pokémon sprites use high-quality Generation V animated GIFs from the PokeAPI CDN.
 - **Retro Aesthetic** — Pixel-art fonts, dark mode UI, gradient backgrounds, and smooth CSS animations throughout.
 - **Responsive Layout** — Clean component architecture that scales across screen sizes.
@@ -43,7 +43,7 @@ PokéLearn is a gamified, Pokémon-inspired web application that teaches data sc
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 poke-learn/
@@ -85,7 +85,7 @@ poke-learn/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - **Node.js** ≥ 20.19 (required by Vite)
@@ -129,7 +129,7 @@ npm run preview
 
 ---
 
-## 🎯 How to Play
+## How to Play
 
 1. **Sign Up** — Create your trainer profile and select your interests.
 2. **Take the Pretest** — Answer 12 questions to determine your rank and receive your starter Pokémon:
@@ -143,7 +143,7 @@ npm run preview
 
 ---
 
-## 🧪 Regenerating Quiz Questions
+## Regenerating Quiz Questions
 
 To regenerate the adaptive quiz bank using the Groq API:
 
@@ -155,7 +155,7 @@ This will query LLaMA to produce ~100 questions per module across Easy, Medium, 
 
 ---
 
-## 📄 License
+## License
 
 This project is for educational purposes.
 

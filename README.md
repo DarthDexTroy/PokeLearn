@@ -158,6 +158,8 @@ This will query LLaMA to produce ~100 questions per module across Easy, Medium, 
 ## License
 
 This project is for educational purposes.
+Pokémon and Pokémon character names are trademarks of Nintendo, Game Freak, and The Pokémon Company.
+This project is a non-commercial educational project.
 
 ---
 
